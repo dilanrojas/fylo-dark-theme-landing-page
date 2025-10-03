@@ -1,0 +1,138 @@
+---
+import IconFacebook from '../assets/IconFacebook.astro';
+import IconTwitter from '../assets/IconTwitter.astro';
+import IconInstagram from '../assets/IconInstagram.astro';
+---
+
+<footer class="pm-footer">
+  <div class="pm-footer-wrapper wrapper">
+    <picture class="logo-picture">
+      <img src="/logo.svg" alt="Fylo logo">
+    </picture>
+    <nav class="pm-footer-nav">
+      <div class="pm-footer-nav-location">
+        <img src="/icon-location.svg" alt="Location pin icon">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+      </div>
+      <ul class="pm-footer-nav-contact-list flow" style="--flow-space: 1.5rem">
+        <li>
+          <img src="/icon-phone.svg" alt="Phone icon">
+          <p>+1-543-123-4567</p>
+        </li>
+        <li>
+          <img src="/icon-email.svg" alt="Email icon">
+          <p>example@fylo.com</p>
+        </li>
+      </ul>
+      <ul class="pm-footer-nav-list flow">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Jobs</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Privacy</a></li>
+      </ul>
+      <ul class="pm-footer-nav-social-list">
+        <li><a href="#"><IconFacebook /></a></li>
+        <li><a href="#"><IconTwitter /></a></li>
+        <li><a href="#"><IconInstagram /></a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<style>
+  .pm-footer {
+    background-color: var(--navy-950);
+    padding-top: 12rem;
+    padding-bottom: 3rem;
+  }
+
+  .logo-picture {
+    margin-bottom: 3rem;
+    width: 110px;
+
+    & img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    } 
+  }
+
+  .pm-footer-nav {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4rem 2rem;
+  }
+
+  .pm-footer-nav-location {
+    display: flex;
+    align-items: start;
+    gap: 1.5rem;
+    max-width: 40ch
+  }
+
+  .pm-footer-nav-contact-list li {
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  .pm-footer-nav-list {
+    columns: 2;
+    gap: 4rem;
+  }
+
+  .pm-footer-nav-list a {
+    transition: color .12s ease;
+
+    &:hover {
+      color: var(--teal-200);
+    }
+  }
+
+  .pm-footer-nav-social-list {
+    display: flex;
+    gap: 1rem;
+  }
+
+  .pm-footer-nav-social-list a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: .5rem;
+    border: 1px solid currentColor;
+    border-radius: 100%;
+    transition: border .12s ease, color .12s ease;
+
+    &:hover {
+      color: var(--teal-200)
+    }
+  }
+
+  @media (width <= 568px) {
+    .pm-footer-nav {
+      flex-direction: column;
+    }
+
+    .pm-footer-nav-list {
+      columns: 1;
+    }
+
+    .pm-footer-nav-list li:nth-child(4) {
+      margin-top: 3rem!important;
+    }
+
+    .pm-footer-nav-social-list {
+      margin-inline: auto;
+    }
+  }
+</style>
+
+<style is:global>
+  .pm-footer-nav-social-list a svg {
+    width: 18px;
+    transition: color .12s ease;
+  }
+</style>

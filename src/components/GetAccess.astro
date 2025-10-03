@@ -1,0 +1,70 @@
+<article class="get-access flow wrapper" style="--width: 880px">
+  <h2>Get early access today</h2>
+  <p>It only takes a minute to sign up and our free started tier is extremely generous. If you have any questions, our support team would be happy to help you.</p>
+  <form>
+    <input
+        type="email"
+        name="get-access"
+        placeholder="email@example.com"
+    >
+    <button class="get-started" type="button">
+      Get Started For Free
+    </button>
+  </form>
+</article>
+
+<style>
+  .get-access {
+    background-color: var(--navy-850);
+    text-align: center;
+    margin-inline: auto;
+    padding: 3rem 6rem;
+    border-radius: 5px;
+    box-shadow: 5px 5px 10px #111723;
+    transform: translateY(110px);
+
+    & h2 { font-size: 2rem; }
+    & p { max-width: 80ch; margin-inline: auto; }
+  }
+
+  .get-access form {
+    display: flex;
+    gap: 2rem;
+    width: 100%;
+    height: 45px;
+    margin-top: 2.5rem;
+
+    & input {
+      width: 100%;
+      height: 100%;
+      padding-inline: 3rem;
+      border-radius: 30px;
+      font-size: .9rem;
+    }
+
+    & input::placeholder { color: #bbb }
+  }
+
+  .get-access .get-started {
+    padding: 0rem;
+    min-width: 210px;
+  }
+
+  @media (width <= 768px) {
+    .get-access {
+      padding: 3rem 2rem;
+    }
+
+    .get-access h2 {
+      font-size: 1.5rem;
+    }
+
+    .get-access form {
+      flex-direction: column;
+      gap: 1.8rem;
+      height: 130px;
+
+      & > * { height: 100% }
+    }
+  }
+</style>

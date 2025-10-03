@@ -1,0 +1,33 @@
+---
+interface Props {
+  icon: string
+  title: string
+  content: string
+}
+
+const { icon, title, content } = Astro.props;
+---
+
+<article class="feature">
+  <img src={icon} alt="Feature icon">
+  <h3>{title}</h3>
+  <p>{content}</p>
+</article>
+
+<style>
+  .feature {
+    text-align: center;
+    text-wrap: pretty;
+    max-width: 53vh;
+  }
+
+  .feature img {
+    margin-inline: auto;
+    margin-bottom: 1.6rem;
+  }
+
+  .feature h3 {
+    line-height: 1;
+    margin-bottom: 1rem
+  }
+</style>

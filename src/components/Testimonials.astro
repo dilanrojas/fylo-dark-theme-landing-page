@@ -1,0 +1,62 @@
+---
+import Testimonial from './Testimonial.astro';
+---
+
+<section class="testimonials wrapper">
+  <img src="./bg-quotes.png" alt="Quotes" class="big-quotes">
+
+  <Testimonial
+      content="Fylo has improved our team productivity by and order of magnitude. Since making the switch our team has become a well-oiled collaboration machine."
+      avatar="/profile-1.jpg"
+      name="Satish Patel"
+      role="Founder & CEO, Huddle"
+  />
+
+  <Testimonial
+      content="Fylo has improved our team productivity by and order of magnitude. Since making the switch our team has become a well-oiled collaboration machine."
+      avatar="/profile-2.jpg"
+      name="Bruce McKenzle"
+      role="Founder & CEO, Huddle"
+  />
+
+  <Testimonial
+      content="Fylo has improved our team productivity by and order of magnitude. Since making the switch our team has become a well-oiled collaboration machine."
+      avatar="/profile-3.jpg"
+      name="Iva Boyd"
+      role="Founder & CEO, Huddle"
+  />
+
+</section>
+
+<style>
+  .testimonials {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    padding-bottom: 6rem
+  }
+
+  .big-quotes {
+    position: absolute;
+    top: 0;
+    margin-top: -2.4rem;
+    left: 0;
+    margin-left: -.6rem;
+    z-index: -1;
+  }
+
+  @media (width <= 728px) {
+    .testimonials {
+      max-width: 80dvh;
+      flex-direction: column;
+    }
+
+    .big-quotes {
+      margin-top: -1.5rem;
+      margin-left: .4rem;
+      width: 32px;
+    }
+  }
+</style>

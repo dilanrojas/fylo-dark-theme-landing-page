@@ -1,0 +1,53 @@
+<header class="pm-header wrapper">
+  <picture class="logo-wrapper">
+    <img src="/logo.svg" alt="Fylo logo">
+  </picture>
+  <nav class="pm-header-nav">
+    <ul class="pm-header-nav-list">
+      <li><a href="#">Features</a></li>
+      <li><a href="#">Team</a></li>
+      <li><a href="#">Sign In</a></li>
+    </ul>
+  </nav>
+</header>
+
+<style>
+  .pm-header {
+    padding-block: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .pm-header-nav-list {
+    display: flex;
+    gap: 2rem;
+  }
+
+  .pm-header-nav-list a {
+    position: relative;
+    display: flex;
+    justify-content: center;
+
+    &::before {
+      position: absolute;
+      content: '';
+      bottom: 0;
+      margin-bottom: .1rem;
+      width: 0%;
+      height: 1px;
+      background-color: var(--white);
+      transition: width .12s ease;
+    }
+  }
+
+  .pm-header-nav-list a:hover::before {
+    width: 100%;
+  }
+
+  @media (width <= 768px) {
+    .logo-wrapper img {
+      width: 96px;
+    }
+  }
+</style>

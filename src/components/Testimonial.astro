@@ -1,0 +1,49 @@
+---
+interface Props {
+  content: string
+  avatar: string
+  name: string
+  role: string
+}
+
+const { content, avatar, name, role } = Astro.props
+---
+
+<article class="testimonial">
+  <p>{content}</p>
+  <div class="testimonial-avatar">
+    <img src={avatar} alt={`Avatar of ${name}`}>
+    <div class="testimonial-avatar-data">
+      <h3>{name}</h3>
+      <span>{role}</span>
+    </div>
+  </div>
+</article>
+
+<style>
+  .testimonial {
+    background-color: var(--navy-800);
+    padding: 2rem;
+    padding-top: 2.5rem;
+    border-radius: 5px;
+    box-shadow: 10px 10px 3px #1C2333;
+  }
+
+  .testimonial p {
+    margin-bottom: 1.5rem;
+  }
+
+  .testimonial-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 1rem;
+    font-size: .8rem;
+
+    & img {
+      width: 32px;
+      height: auto;
+      border-radius: 100%;
+    }
+  }
+</style>

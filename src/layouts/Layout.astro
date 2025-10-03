@@ -1,0 +1,127 @@
+---
+  import Header from "../components/Header.astro";
+  import Footer from "../components/Footer.astro";
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro Basics</title>
+	</head>
+	<body>
+    <Header />
+    <main>
+      <slot />
+    </main>
+    <Footer />
+	</body>
+</html>
+
+<style is:global>
+  @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+  :root {
+    --navy-850: hsl(217, 28%, 15%);
+    --navy-900: hsl(218, 28%, 13%);
+    --navy-950: hsl(216, 53%, 9%);
+    --navy-800: hsl(219, 30%, 18%);
+    --teal-200: hsl(176, 68%, 64%);
+    --cyan-500: hsl(198, 60%, 50%);
+    --red-500: hsl(0, 100%, 63%);
+    --white: hsl(0, 0%, 100%);
+
+    --ff-html: "Open Sans", sans-serif;
+    --ff-heading: "Raleway", sans-serif;
+  }
+
+  *{
+    margin: 0;
+    padding: 0;
+  }
+
+  *, *::after, *::before { box-sizing: border-box }
+
+  html {
+    font-size: 14px;
+    font-family: var(--ff-html);
+    color: var(--white);
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: var(--navy-900);
+    overflow-x: hidden;
+  }
+
+  ul, ol {
+    list-style: none;
+  }
+
+  a {
+    text-decoration: none;
+    color: currentColor
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.5
+  }
+
+  img,
+  svg,
+  picture {
+    display: block;
+  }
+
+  svg {
+    fill: currentColor
+  }
+
+  input {
+    background: var(--white);
+    border: none;
+    outline: none;
+    font-size: inherit;
+    font-family: inherit;
+  }
+
+  button {
+    cursor: pointer;
+    background: transparent;
+    font-size: inherit;
+    font-weight: inherit;
+    font-family: inherit;
+    border: none;
+  }
+
+  span {
+    display: block;
+  }
+
+  /* Utility classes */
+  .wrapper {
+    --width: 1200px;
+    --padding: 2rem;
+
+    width: min(var(--width), 100% - var(--padding) * 2);
+    margin-inline: auto;
+  }
+
+  .flow > * + * {
+    margin-top: var(--flow-space, 1rem);
+  }
+
+  .get-started {
+    background: linear-gradient(to right, var(--teal-200), var(--cyan-500));
+    color: var(--white);
+    padding: 1rem 6.5rem;
+    border-radius: 30px;
+  }
+
+  .get-started:hover {
+    background: var(--teal-200);
+  }
+</style>
